@@ -7,10 +7,10 @@ class Repomon < Formula
   # Per-arch prebuilt binaries: each architecture's archive has its own sha256.
   if Hardware::CPU.arm?
     url "https://github.com/AliHamzaAzam/repomon/releases/download/v#{version}/repomon-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "9f5e48c77bdaffcc79c353f0c0678917e8dd33b0d7cbf004d66a487a64963dc6" # aarch64
+    sha256 "5859b45cb3d2cbc078c64e7271598763cc5212115cc78cb0afee70196ea70b0d" # aarch64
   else
     url "https://github.com/AliHamzaAzam/repomon/releases/download/v#{version}/repomon-#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "74695b7b9e9948344fc3f6de73de4794d6a06697bcead21cd935624575b3c4b9" # x86_64
+    sha256 "44296658bfccdf20b6e4664bbd178225a8ea88a3b235de166eaaf03a6bb8a997" # x86_64
   end
 
   head do
