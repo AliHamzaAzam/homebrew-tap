@@ -1,16 +1,16 @@
 class Repomon < Formula
   desc "Fleet control for parallel AI coding agents across many repos"
   homepage "https://github.com/AliHamzaAzam/repomon"
-  version "0.11.0"
+  version "0.11.1"
   license "Apache-2.0"
 
   # Per-arch prebuilt binaries: each architecture's archive has its own sha256.
   if Hardware::CPU.arm?
     url "https://github.com/AliHamzaAzam/repomon/releases/download/v#{version}/repomon-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "7b344046426c5cd536411c29690df4ad989ef13134d9fe5a6b597296e1a1ae95" # aarch64
+    sha256 "0c1023cd81d85a1255f8bb770982044b3d9f72f8c7068cae1b2f58c4ee193f2b" # aarch64
   else
     url "https://github.com/AliHamzaAzam/repomon/releases/download/v#{version}/repomon-#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "892eafaab44d6831c435f232eda13f892c7cd2f0bb1562f2cd3c199391d09a0f" # x86_64
+    sha256 "76798b8edcd9b329660c0907f944e1b228a85a190d530a21ca13dc933b2a5324" # x86_64
   end
 
   head do
